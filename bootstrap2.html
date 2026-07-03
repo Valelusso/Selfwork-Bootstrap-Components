@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Cinema</title>
+</head>
+<link rel="stylesheet" href="bootstrap2.css">
+<body>
+
+
+    <!-- 1. Menu in alto (Modificato: ora utilizza il component navbar di Bootstrap) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Menu</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#i-film">FILM</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#il-form">LAVORA CON NOI</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header grande -->
+    <div class="hero">
+        <h1>IL MIO BLOG DI CINEMA</h1>
+    </div>
+
+    <!-- Sezione 3 film (Modificato: gli articoli sotto l'header sono diventati card di Bootstrap) -->
+    <div id="i-film" class="spazio">
+        <div class="container">
+            <h2 style="text-align: center;">I FILM DEL SITO</h2>
+            <br>
+            <div class="row">
+                
+                <!-- Film 1 -> Card -->
+                <div class="col-12 col-md-4">
+                    <div class="card">
+                        <a href="https://rottentomatoes.com">
+                            <img src="https://placeholder.com" class="card-img-top" alt="foto">
+                        </a>
+                        <div class="card-body">
+                            <h3 class="card-title">Film Fantascienza</h3>
+                            <p class="card-text">Questo è un film di fantascienza ambientato nello spazio molto bello.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Film 2 -> Card -->
+                <div class="col-12 col-md-4">
+                    <div class="card">
+                        <a href="https://rottentomatoes.com">
+                            <img src="https://placeholder.com" class="card-img-top" alt="foto">
+                        </a>
+                        <div class="card-body">
+                            <h3 class="card-title">Film Horror</h3>
+                            <p class="card-text">Questo invece è un film horror che fa molta paura di notte.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Film 3 -> Card -->
+                <div class="col-12 col-md-4">
+                    <div class="card">
+                        <a href="https://rottentomatoes.com">
+                            <img src="https://placeholder.com" class="card-img-top" alt="foto">
+                        </a>
+                        <div class="card-body">
+                            <h3 class="card-title">Film Commedia</h3>
+                            <p class="card-text">Una commedia divertente da vedere con gli amici per ridere insieme.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Aggiungi un carosello sotto le card -->
+    <div id="carosello-film" class="container my-4">
+        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://placeholder.com" class="d-block w-100" alt="Slide 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://placeholder.com" class="d-block w-100" alt="Slide 2">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 4. Aggiungi un accordion che simula delle FAQ -->
+    <div id="faq-sezione" class="container my-4">
+        <div class="accordion" id="accordionFaq">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Domanda 1: Quando escono le nuove recensioni?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Le recensioni vengono pubblicate ogni settimana.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sezione Form Lavora con noi -->
+    <div id="il-form" class="spazio-grigio">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-6">
+                    
+                    <div class="blocco-form">
+                        <h3>Lavora con noi</h3>
+                        <br>
+                        <form>
+                            <label>Email:</label>
+                            <input type="email" id="email" required>
+                            <br><br>
+                            <label>Password:</label>
+                            <input type="password" id="password" required>
+                            <br><br>
+                            
+                            <!-- Bottone che apre la modal con gli attributi di bootstrap -->
+                            <button type="button" class="pulsante-invia" data-bs-toggle="modal" data-bs-target="#finestra">
+                                Invia Candidatura
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Il Footer richiesto -->
+    <div class="footer-sito">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <p>Proprietario: Mario Rossi</p>
+                    <p>P.IVA: 12345678901</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <p>I nostri social:</p>
+                    <a href="#">Facebook</a> - <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LA MODAL DI BOOTSTRAP (Copiata base dal loro sito) -->
+    <div class="modal fade" id="finestra" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Messaggio</h5>
+                </div>
+                <div class="modal-body">
+                    <p>Grazie per averci contattato</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" data-bs-dismiss="modal">Chiudi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS di bootstrap obbligatorio in fondo per far aprire la modal al click -->
+    <script src="https://jsdelivr.net"></script>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,113 @@
+
+
+/* Stile scolastico basilare */
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding-top: 50px; /* Spazio per la navbar sopra */
+}
+/* Navbar bloccata in alto (Mantenuta per retrocompatibilità e componenti di reset) */
+.menu-alto {
+    background-color: black;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 50px;
+    padding-top: 15px;
+    z-index: 999;
+}
+
+.menu-alto a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+/* Hero grande tutta la pagina */
+.hero {
+    background-color: gray;
+    color: white;
+    height: calc(100vh - 50px);
+    text-align: center;
+    padding-top: 200px; /* Trucco banale per mandare il titolo al centro */
+}
+/* Spaziature sezioni */
+.spazio {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.spazio-grigio {
+    background-color: #eeeeee;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+/* MODIFICATO: Sostituito .quadrato con le classi .card di Bootstrap mantenendo il tuo stile */
+.card {
+    background-color: white !important;
+    border: 1px solid black !important;
+    border-radius: 0px !important; /* Rimuove l'arrotondamento di Bootstrap per mantenere lo stile squadrato */
+    margin-bottom: 10px;
+}
+
+.card-img-top {
+    width: 100%;
+    border-radius: 0px !important;
+}
+
+.card-body {
+    padding: 10px;
+}
+/* AGGIUNTO: Regola per il nuovo componente Carosello richiesto */
+.carousel-item img {
+    width: 100%;
+    height: 400px; /* Altezza fissa scolastica per le immagini del carosello */
+    object-fit: cover;
+}
+/* AGGIUNTO: Regola per il nuovo componente Accordion delle FAQ richiesto */
+.accordion-item {
+    border: 1px solid black !important;
+    margin-bottom: 10px;
+}
+/* Form */
+.blocco-form {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 20px;
+}
+
+.blocco-form input {
+    width: 100%;
+    padding: 5px;
+}
+
+.pulsante-invia {
+    background-color: green;
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border: none;
+}
+/* Footer semplice */
+.footer-sito {
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+}
+
+.footer-sito a {
+    color: yellow;
+}
+/* Media query scolastica per rimpicciolire il testo sui telefoni */@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 20px;
+    }
+    .hero {
+        padding-top: 100px; /* Abbassa di meno sui telefoni */
+    }
+    .carousel-item img {
+        height: 200px; /* Rimpicciolisce il carosello sui telefoni */
+    }
+}
+
+
